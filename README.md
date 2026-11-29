@@ -457,6 +457,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
 - ### **B**
 
   - [Baba Sekhar](https://github.com/babasekhar)
+  - [Balintedoc] (https://github.com/balintedoc).
   - [Bharat Singh Parihar](https://github.com/bharat3645)
 
 
